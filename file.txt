@@ -1,1 +1,2 @@
 setting up and basic commands initialise a new git sepository
+for rebasing 
